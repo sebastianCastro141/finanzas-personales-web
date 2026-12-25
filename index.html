@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Proyecto personal en desarrollo para organizar movimientos, revisar saldos y planificar gastos de manera local.">
+<title>Finanzas personales · Proyecto y privacidad</title>
+<style>
+:root{--paper:#faf9f4;--ink:#172e3a;--blue:#324fc6;--line:#d7dcd8;--muted:#435865}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.06rem/1.6 system-ui,sans-serif}
+.wrap{width:min(1120px,89%);margin:auto}
+header,nav,.brand,.status,.link,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}
+a{color:var(--blue);text-underline-offset:5px}
+a:focus-visible{outline:3px solid #b34421;outline-offset:6px}
+.brand,nav a,.link{text-decoration:none;font-weight:650}
+.brand{gap:10px;letter-spacing:-.04em;font-size:1.15rem}
+.brand,nav a{color:inherit}
+nav{gap:32px;font-size:.95rem}
+nav a:hover,.link:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:4%;padding:clamp(40px,6vw,88px) 0}
+.status{gap:10px;font-size:.79rem;letter-spacing:.075em;text-transform:uppercase;font-weight:700;color:#216550}
+.status:before{content:"";width:9px;height:9px;border-radius:50%;background:#258061}
+h1,h2,h3{letter-spacing:-.055em;margin:0;line-height:1.1}
+h1{font-size:clamp(3.6rem,6.6vw,5.8rem);line-height:.99;letter-spacing:-.074em;margin:23px 0}
+h1 span{color:var(--blue);display:block}
+h2{font-size:clamp(2rem,3.3vw,2.7rem)}
+h3{font-size:1.34rem;letter-spacing:-.035em}
+p{color:var(--muted);margin:14px 0 0}
+.hero p{font-size:clamp(1.1rem,1.5vw,1.25rem);max-width:44ch}
+.link{gap:12px;margin-top:26px;width:fit-content}
+.art{width:100%;display:block}
+section{scroll-margin-top:16px}
+.band{border-top:1px solid var(--line);padding:52px 0 64px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:38px}
+.features svg{width:36px;height:36px;color:var(--blue);margin-bottom:14px}
+.privacy{background:#e9efe9}
+.privacy .wrap{display:grid;grid-template-columns:1fr 2fr;gap:5%;padding:60px 0}
+.privacy p:first-child{margin:0}
+footer{border:0;font-size:.9rem;gap:14px}
+@media(max-width:760px){
+header{padding:18px 0}.brand{font-size:1rem;gap:6px}.brand svg{width:29px}nav{gap:16px;font-size:.87rem}
+.hero,.features,.privacy .wrap{grid-template-columns:1fr;gap:30px}
+.hero{padding:46px 0 30px}.art{max-width:385px;margin:auto}
+h1{font-size:clamp(2.5rem,13.7vw,4.25rem);margin:18px 0}
+.features{margin-top:28px}.features svg{margin-bottom:6px}
+.band,.privacy .wrap{padding:38px 0}.privacy .wrap{gap:20px}
+footer{flex-wrap:wrap}
+}
+@media(max-width:440px){nav a:first-child{display:none}.status{font-size:.71rem}}
+</style>
+</head>
+<body id="inicio">
+<header class="wrap">
+<a class="brand" href="#inicio"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#324fc6"/><path fill="white" d="M9 9h19l-4 5H14v4h9l-4 5h-5v5H9z"/></svg>Finanzas personales</a>
+<nav aria-label="Principal"><a href="#proyecto">Proyecto</a><a href="#privacidad">Privacidad</a></nav>
+</header>
+<main>
+<section class="wrap hero" aria-labelledby="titulo">
+<div>
+<div class="status">Proyecto en desarrollo</div>
+<h1 id="titulo">Finanzas <span>personales.</span></h1>
+<p>Una herramienta de uso personal para reunir movimientos, revisar saldos y planificar gastos desde la computadora.</p>
+<a class="link" href="#proyecto">Conocer el proyecto <span aria-hidden="true">↓</span></a>
+</div>
+<svg class="art" aria-hidden="true" viewBox="0 0 510 410" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.25" fill="#b4bfd2"/></pattern>
+<path id="sheet" d="M0 0H221V298L204 287L187 298L170 287L153 298L136 287L119 298L102 287L85 298L68 287L51 298L34 287L17 298L0 287Z"/>
+</defs>
+<rect x="9" y="12" width="490" height="382" rx="68" fill="url(#dots)"/>
+<g stroke="#172e3a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(119 72) rotate(-12 109 140)">
+<rect x="0" y="8" width="235" height="285" rx="13" fill="#172e3a"/>
+<rect width="235" height="285" rx="13" fill="#324fc6"/>
+<path d="M25 0V285" fill="none"/>
+</g>
+<g transform="translate(163 47) rotate(8 110 145)">
+<use href="#sheet" x="5" y="6" fill="#172e3a"/><use href="#sheet" fill="#fffdf7"/>
+<path d="M24 29h72m74 0h25" stroke-width="7"/>
+<path d="M24 52h173M24 186h173" stroke-dasharray="4 7" stroke-width="2"/>
+<circle cx="85" cy="119" r="43" fill="#a9dcc4"/>
+<path d="M85 119V76A43 43 0 0 1 122.24 140.5Z" fill="#324fc6"/>
+<path d="M85 119l37.24 21.5A43 43 0 0 1 62 155.33Z" fill="#fac35d"/>
+<circle cx="85" cy="119" r="20" fill="#fffdf7"/>
+<path d="M150 100h35m-35 19h26m-26 19h17M26 211h71m-71 21h97m-97 21h53m83-42h30m-30 21h30m-30 21h30" stroke-width="5"/>
+</g>
+<g transform="translate(384 182) rotate(29 14 86)">
+<path d="M4 10H32V166L18 200L4 166Z" fill="#172e3a"/>
+<path d="M0 6Q0 0 6 0H22Q28 0 28 6V164L14 196L0 164Z" fill="#ff986b"/>
+<path d="M0 22h28v14H0z" fill="#f9f5e9"/><path d="M0 164h28l-14 32z" fill="#ffdfae"/>
+<path d="M9 184h10l-5 12z" fill="#172e3a"/><path d="M10 37v126"/>
+</g>
+<g transform="translate(109 276) rotate(-12)">
+<circle cx="6" cy="6" r="48" fill="#172e3a"/><circle r="48" fill="#fac35d"/><circle r="38" fill="none" stroke-width="2"/>
+<path d="M13-16C7-24-15-21-15-10C-15 2 15-2 15 10C15 22-8 25-15 16M0-28V28" fill="none" stroke-width="5"/>
+</g>
+<path d="M71 55Q73 79 94 81Q73 84 71 107Q69 84 48 81Q69 79 71 55Z" fill="#fac35d"/>
+<path d="M444 95v28m-14-14h28M424 315v22m-11-11h22" stroke="#324fc6" stroke-width="5"/>
+</g></svg>
+</section>
+<section class="wrap band" id="proyecto" aria-labelledby="objetivo">
+<h2 id="objetivo">Qué busca resolver</h2>
+<div class="features">
+<article><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h24v28l-6-3-6 3-6-3-6 3zM12 12h12m-12 6h12m-12 6h6"/></svg>
+<h3>Ordenar movimientos</h3><p>Reunir los extractos y reportes del titular en un registro local de ingresos, gastos y transferencias.</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="14"/><path d="m11 18 5 5 10-11"/></svg>
+<h3>Comprobar saldos</h3><p>Comparar los movimientos con el cierre de cada mes para detectar diferencias y evitar duplicados.</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="28" height="25" rx="4"/><path d="M11 4v6m14-6v6M4 15h28M11 22h4m6 0h4m-14 5h4"/></svg>
+<h3>Planificar el mes</h3><p>Consultar vencimientos, cuotas y gastos previstos para estimar cuánto queda disponible.</p></article>
+</div>
+</section>
+<section class="privacy" id="privacidad" aria-labelledby="politica">
+<div class="wrap">
+<h2 id="politica">Política de privacidad</h2>
+<div><p><strong>Este sitio es informativo.</strong> No solicita datos personales, claves ni archivos financieros. No incluye formularios, cookies propias ni herramientas de análisis de visitas.</p>
+<p>La aplicación se desarrolla para uso privado del titular. Los extractos se procesan en su equipo y quedan fuera de este sitio. El proyecto no ofrece servicios de pago ni permite mover dinero.</p>
+<p>GitHub Pages aloja la página y registra la dirección IP de quienes la visitan por motivos de seguridad. Consultá la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>.</p></div>
+</div>
+</section>
+</main>
+<footer class="wrap"><span>Finanzas personales</span><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
